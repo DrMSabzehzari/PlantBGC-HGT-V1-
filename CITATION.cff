@@ -3,12 +3,12 @@ message: "If you use PlantBGC-HGT v1 in your research, please cite it using the 
 title: "Leakage-controlled heterogeneous graph transformers with conformal uncertainty and SmoothGrad attribution for plant biosynthetic gene cluster mining"
 version: "1.0.0"
 license: "MIT"
-doi: "[ZENODO_DOI]"
-repository-code: "[GITHUB_URL]"
+doi: ""
+repository-code: "https://github.com/DrMSabzehzari/PlantBGC-HGT-V1-.git"
 authors:
-  - family-names: "[AUTHOR_LAST_NAME]"
-    given-names: "[AUTHOR_FIRST_NAME]"
-    orcid: "https://orcid.org/[ORCID]"
+  - family-names: "[Sabzehzari & Zeinali]"
+    given-names: "[Mohammad & Masoumeh]"
+    orcid: "https://orcid.org/[0000-0002-9332-4834]"
 keywords:
   - "biosynthetic gene clusters"
   - "plant specialized metabolism"

@@ -1,0 +1,21 @@
+# Large raw public archives
+02_Raw_Data/*.tar.gz
+02_Raw_Data/*.zip
+02_Raw_Data/*.csv.gz
+*.tar.gz
+*.zip
+*.csv.gz
+
+# Caches & checkpoints
+esm2_cache/
+ncbi_cache/
+checkpoints_v1/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp

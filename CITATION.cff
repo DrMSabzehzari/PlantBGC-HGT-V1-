@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use PlantBGC-HGT v1 in your research, please cite it using the metadata below."
+title: "Leakage-controlled heterogeneous graph transformers with conformal uncertainty and SmoothGrad attribution for plant biosynthetic gene cluster mining"
+version: "1.0.0"
+license: "MIT"
+doi: "[ZENODO_DOI]"
+repository-code: "[GITHUB_URL]"
+authors:
+  - family-names: "[AUTHOR_LAST_NAME]"
+    given-names: "[AUTHOR_FIRST_NAME]"
+    orcid: "https://orcid.org/[ORCID]"
+keywords:
+  - "biosynthetic gene clusters"
+  - "plant specialized metabolism"
+  - "heterogeneous graph transformer"
+  - "conformal prediction"
+  - "smoothgrad"
+  - "data leakage"

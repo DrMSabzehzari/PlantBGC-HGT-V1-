@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-00A087?style=flat-square)](LICENSE)
 [![CI](https://img.shields.io/badge/CI-py__compile%20%2B%20AST-4DBBD5?style=flat-square)](.github/workflows/ci_syntax_check.yml)
 
-**Leakage-controlled heterogeneous graph transformers with conformal uncertainty and SmoothGrad attribution for plant biosynthetic gene cluster mining.**
+**Leakage-Controlled Graph Transformers for Plant Biosynthetic Gene Cluster Discovery with Explainable Uncertainty.**
 
 ![Graphical Abstract](assets/graphical_abstract.jpg)
 
@@ -69,4 +69,4 @@ Open `notebooks/06_Colab_v1_Full_Remediation_Pipeline.ipynb` (runs `03 â†’ 04 â†
 
 Released under the **MIT License** (`LICENSE`). Cite using `CITATION.cff` or:
 
-> [AUTHOR_NAMES]. *Leakage-controlled heterogeneous graph transformers with conformal uncertainty and SmoothGrad attribution for plant biosynthetic gene cluster mining.* v3.0.0 (2026). Zenodo DOI: `[ZENODO_DOI]`.
+> Sabzehzari Mohammad & Zeinali Masoumeh. *Leakage-Controlled Graph Transformers for Plant Biosynthetic Gene Cluster Discovery with Explainable Uncertainty.* v1.0.0 (2026). DOI.
